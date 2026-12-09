@@ -1,20 +1,20 @@
 {
-  "name": "adafruit_circuitpython_requests",
-  "package": "adafruit-circuitpython-requests",
-  "version": "1.0.0",
-  "title": "مكتبة adafruit_circuitpython_requests — مكتبة adafruit_requests للغة APL للغة APL",
-  "description": "مكتبة adafruit_requests للغة APL. كلمات عربية للغة APL تلف حزمة adafruit_requests.",
-  "entry": "adafruit_circuitpython_requests_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "adafruit-circuitpython-requests"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "adafruit_circuitpython_requests"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-adafruit_circuitpython_requests"
+ "name": "adafruit_circuitpython_requests",
+ "package": "adafruit-circuitpython-requests",
+ "version": "1.0.0",
+ "title": "مكتبة adafruit_circuitpython_requests للغة APL",
+ "description": "مكتبة adafruit_requests للغة APL. كلمات عربية للغة APL تلف حزمة adafruit_requests.",
+ "entry": "adafruit_circuitpython_requests_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "adafruit-circuitpython-requests"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "adafruit_circuitpython_requests"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-adafruit_circuitpython_requests"
 }
