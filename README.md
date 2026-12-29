@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة adafruit_circuitpython_requests للغة APL
 
 مكتبة adafruit_requests للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `adafruit_requests`.
